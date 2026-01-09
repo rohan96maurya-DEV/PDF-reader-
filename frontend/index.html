@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>PDF Reader System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2>PDF Reader System</h2>
+
+<div class="container">
+
+    <input type="file" id="fileInput" accept="application/pdf">
+
+    <h3>Uploaded PDFs</h3>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Sr No.</th>
+                <th>PDF Name</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+        <tbody id="pdfTable"></tbody>
+    </table>
+
+    <div id="pdfInfo">No PDF loaded</div>
+
+    <div class="controls">
+        <button type="button" id="prevBtn">⬅ Prev</button>
+        <span id="pageInfo">Page 0 / 0</span>
+        <button type="button" id="nextBtn">Next ➡</button>
+
+        <input type="number" id="pageInput" placeholder="Page no." min="1">
+        <button type="button" id="goPageBtn">Go</button>
+    </div>
+    
+
+    <div class="controls">
+        <button type="button" id="zoomOutBtn">➖ Zoom Out</button>
+        <button type="button" id="zoomInBtn">➕ Zoom In</button>
+    </div>
+
+    <div class="viewer">
+        <canvas id="pdfCanvas"></canvas>
+    </div>
+
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/2.16.105/pdf.min.js"></script>
+<script src="app.js" defer></script>
+
+</body>
+</html>
